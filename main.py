@@ -18,7 +18,7 @@ class WelcomePage(QWidget):
     def __init__(self):
         super().__init__()
 
-        self.setWindowTitle("SnakeCode Compiler – Welcome")
+        self.setWindowTitle("SnakeCode Compiler")
         self.resize(980, 600)
 
         # ----------- STYLE GLOBAL LIGHT MODE -----------
