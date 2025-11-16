@@ -23,7 +23,7 @@ class WelcomePage(QWidget):
 
         # ----------- STYLE GLOBAL LIGHT MODE -----------
         self.setStyleSheet("""
-            QWidget {
+            QWidget { 
                 background-color: #f5f5f5;
                 color: #333333;
                 font-family: Segoe UI, Arial;
